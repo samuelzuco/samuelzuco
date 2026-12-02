@@ -33,6 +33,7 @@
 
 ---
 
-## 📚 Em estudo
+## 💼 Experiência
 
-Banco de dados (MER, MR, SQL), desenvolvimento full stack e inglês (B1).
+- **Aprendiz na Indovinya (Indorama Ventures)**, 2025–2026: dashboards em Power BI, planilhas em Excel, atualização de dados em sistemas e apresentações para a liderança
+- **Assistente Administrativo na Politec**, 2022–2023: relatórios gerenciais, consolidação de dados e atendimento a clientes
